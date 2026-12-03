@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dwarkaa High Trading | Fine Garments & Textile Export</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF8F5',
+            linen: '#EFECE6',
+            charcoal: '#1C1C1C',
+            slate: '#5C5A55',
+            bronze: '#B8860B',
+            bronzeDark: '#966D08',
+            borderSand: '#E2DDD5',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #FAF8F5;
+      color: #1C1C1C;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    h1, h2, h3, .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .glass-nav {
+      background: rgba(250, 248, 245, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .product-card:hover .product-img {
+      transform: scale(1.04);
+    }
+    .modal-backdrop {
+      background: rgba(28, 28, 28, 0.65);
+      backdrop-filter: blur(4px);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-bronze selection:text-white">
+
+  <!-- Sticky Navigation -->
+  <header class="fixed top-0 inset-x-0 z-40 glass-nav border-b border-borderSand transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Brand Wordmark -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-9 h-9 border border-charcoal flex items-center justify-center font-editorial text-xl font-bold tracking-wider group-hover:bg-charcoal group-hover:text-ivory transition-colors">
+          D
+        </div>
+        <div>
+          <span class="font-editorial text-2xl font-bold tracking-tight block leading-none text-charcoal">DWARKAA</span>
+          <span class="text-[10px] uppercase tracking-[0.28em] text-slate font-semibold block mt-0.5">High Trading</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-charcoal/80">
+        <a href="#collections" class="hover:text-bronze transition-colors">Collections</a>
+        <a href="#trade-capabilities" class="hover:text-bronze transition-colors">Trade &amp; Bulk</a>
+        <a href="#craftsmanship" class="hover:text-bronze transition-colors">Quality &amp; Craft</a>
+        <a href="#inquiry" class="hover:text-bronze transition-colors">Contact</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="hidden md:flex items-center gap-3">
+        <button onclick="openLookbook()" class="px-4 py-2 text-xs uppercase tracking-widest font-semibold text-charcoal hover:text-bronze transition-colors">
+          2026 Lookbook
+        </button>
+        <a href="#inquiry" class="px-5 py-2.5 bg-charcoal text-ivory text-xs uppercase tracking-widest font-semibold hover:bg-bronze transition-colors">
+          Request Quote
+        </a>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button id="mobile-menu-btn" class="md:hidden p-2 text-charcoal focus:outline-none" aria-label="Toggle Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-ivory border-b border-borderSand px-6 py-5 space-y-4">
+      <a href="#collections" class="block text-sm font-medium text-charcoal hover:text-bronze">Collections</a>
+      <a href="#trade-capabilities" class="block text-sm font-medium text-charcoal hover:text-bronze">Trade &amp; Bulk</a>
+      <a href="#craftsmanship" class="block text-sm font-medium text-charcoal hover:text-bronze">Quality &amp; Craft</a>
+      <a href="#inquiry" class="block text-sm font-medium text-charcoal hover:text-bronze">Contact</a>
+      <div class="pt-3 border-t border-borderSand flex flex-col gap-2">
+        <button onclick="openLookbook()" class="w-full py-2.5 border border-charcoal text-xs uppercase tracking-widest font-semibold">
+          Preview 2026 Lookbook
+        </button>
+        <a href="#inquiry" class="w-full py-2.5 bg-charcoal text-ivory text-center text-xs uppercase tracking-widest font-semibold">
+          Request Wholesale Quote
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="pt-28 pb-16 md:pt-36 md:pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <!-- Left Copy -->
+      <div class="lg:col-span-6 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1 bg-linen border border-borderSand text-xs uppercase tracking-[0.2em] text-slate font-semibold">
+          <span class="w-1.5 h-1.5 rounded-full bg-bronze"></span>
+          Global Garment Sourcing &amp; Wholesale
+        </div>
+
+        <h1 class="text-5xl sm:text-6xl lg:text-[64px] font-semibold leading-[1.06] tracking-tight text-charcoal">
+          Curated Textiles &amp; Fine Garments for Modern Commerce.
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate leading-relaxed max-w-xl">
+          Dwarkaa High Trading connects fashion retailers, boutique labels, and corporate buyers with meticulously crafted apparel—bridging heritage Indian textile mastery with dependable bulk fulfillment.
+        </p>
+
+        <div class="pt-2 flex flex-wrap items-center gap-4">
+          <a href="#collections" class="px-7 py-3.5 bg-charcoal text-ivory text-xs uppercase tracking-[0.18em] font-semibold hover:bg-bronze transition-colors">
+            Explore Collections
+          </a>
+          <button onclick="openLookbook()" class="px-7 py-3.5 border border-charcoal text-charcoal text-xs uppercase tracking-[0.18em] font-semibold hover:bg-linen transition-colors flex items-center gap-2">
+            <span>Digital Lookbook</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Mini Certifications -->
+        <div class="pt-6 border-t border-borderSand grid grid-cols-3 gap-4 text-xs text-slate">
+          <div>
+            <span class="block font-semibold text-charcoal">Flexible MOQs</span>
+            <span>Starting from 50 pcs/style</span>
+          </div>
+          <div>
+            <span class="block font-semibold text-charcoal">OEM &amp; White Label</span>
+            <span>Custom woven tags &amp; trims</span>
+          </div>
+          <div>
+            <span class="block font-semibold text-charcoal">4-Point QC</span>
+            <span>Pre-dispatch inspection</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Editorial Visual -->
+      <div class="lg:col-span-6">
+        <div class="relative">
+          <div class="aspect-[4/5] overflow-hidden bg-linen border border-borderSand">
+            <img
+              src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1200&q=85"
+              alt="Curated garments hanging in minimalist showroom"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <!-- Floating Editorial Card -->
+          <div class="hidden sm:block absolute -bottom-6 -left-6 bg-ivory border border-borderSand p-5 max-w-xs shadow-sm">
+            <p class="font-editorial italic text-xl text-charcoal leading-snug">
+              “Precision tailoring, breathable natural weaves, and reliable seasonal turnarounds.”
+            </p>
+            <p class="mt-2 text-[11px] uppercase tracking-widest text-bronze font-semibold">
+              Autumn / Winter &amp; Festive 2026 Edit
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust & Trade Metrics Strip -->
+  <section class="border-y border-borderSand bg-linen/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center md:text-left">
+        <div>
+          <span class="font-editorial text-4xl md:text-5xl font-semibold text-charcoal block">15+</span>
+          <span class="text-xs uppercase tracking-widest text-slate mt-1 block">Years in Textile Trade</span>
+        </div>
+        <div>
+          <span class="font-editorial text-4xl md:text-5xl font-semibold text-charcoal block">250k+</span>
+          <span class="text-xs uppercase tracking-widest text-slate mt-1 block">Monthly Unit Capacity</span>
+        </div>
+        <div>
+          <span class="font-editorial text-4xl md:text-5xl font-semibold text-charcoal block">18+</span>
+          <span class="text-xs uppercase tracking-widest text-slate mt-1 block">Export &amp; Domestic Hubs</span>
+        </div>
+        <div>
+          <span class="font-editorial text-4xl md:text-5xl font-semibold text-charcoal block">100%</span>
+          <span class="text-xs uppercase tracking-widest text-slate mt-1 block">AQL 2.5 Quality Audited</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Collections Section -->
+  <section id="collections" class="py-20 md:py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+      <div>
+        <span class="text-xs uppercase tracking-[0.25em] text-bronze font-semibold block mb-2">Wholesale &amp; Retail Catalog</span>
+        <h2 class="text-4xl sm:text-5xl font-semibold text-charcoal">Signature Garment Lines</h2>
+      </div>
+
+      <!-- Filter Tabs -->
+      <div class="flex flex-wrap gap-2" id="category-filters">
+        <button data-filter="all" class="filter-btn active px-4 py-2 text-xs uppercase tracking-wider font-semibold bg-charcoal text-ivory border border-charcoal transition-colors">
+          All Lines
+        </button>
+        <button data-filter="ethnic" class="filter-btn px-4 py-2 text-xs uppercase tracking-wider font-semibold bg-transparent text-charcoal border border-borderSand hover:border-charcoal transition-colors">
+          Ethnic &amp; Festive
+        </button>
+        <button data-filter="menswear" class="filter-btn px-4 py-2 text-xs uppercase tracking-wider font-semibold bg-transparent text-charcoal border border-borderSand hover:border-charcoal transition-colors">
+          Menswear
+        </button>
+        <button data-filter="womenswear" class="filter-btn px-4 py-2 text-xs uppercase tracking-wider font-semibold bg-transparent text-charcoal border border-borderSand hover:border-charcoal transition-colors">
+          Womenswear
+        </button>
+        <button data-filter="essentials" class="filter-btn px-4 py-2 text-xs uppercase tracking-wider font-semibold bg-transparent text-charcoal border border-borderSand hover:border-charcoal transition-colors">
+          Essentials &amp; Knits
+        </button>
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Card 1 -->
+      <article class="product-card group bg-white border border-borderSand flex flex-col justify-between" data-category="ethnic">
+        <div>
+          <div class="aspect-[4/5] overflow-hidden bg-linen relative">
+            <img
+              src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80"
+              alt="Handloom Silk & Chanderi Festive Ensembles"
+              class="product-img w-full h-full object-cover transition-transform duration-500"
+            />
+            <span class="absolute top-3 left-3 bg-ivory/95 px-3 py-1 text-[10px] uppercase tracking-widest font-semibold text-charcoal border border-borderSand">
+              MOQ: 50 Sets
+            </span>
+          </div>
+          <div class="p-6">
+            <span class="text-[11px] uppercase tracking-widest text-bronze font-semibold">Ethnic &amp; Festive</span>
+            <h3 class="text-2xl font-semibold text-charcoal mt-1">Chanderi &amp; Silk-Blend Kurtas</h3>
+            <p class="text-sm text-slate mt-2 leading-relaxed">
+              Intricately woven festive silhouettes featuring zari borders, breathable mulmul linings, and contemporary drapes.
+            </p>
+          </div>
+        </div>
+        <div class="px-6 pb-6 pt-3 border-t border-borderSand/60 flex items-center justify-between">
+          <span class="text-xs text-slate">GSM: 110–145 • Custom Sizing</span>
+          <button onclick="inquireProduct('Chanderi & Silk-Blend Kurtas')" class="text-xs uppercase tracking-wider font-semibold text-charcoal hover:text-bronze flex items-center gap-1">
+            <span>Inquire</span>
+            <span>&rarr;</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="product-card group bg-white border border-borderSand flex flex-col justify-between" data-category="menswear">
+        <div>
+          <div class="aspect-[4/5] overflow-hidden bg-linen relative">
+            <img
+              src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=80"
+              alt="Tailored Egyptian Cotton & Linen Mens Shirts"
+              class="product-img w-full h-full object-cover transition-transform duration-500"
+            />
+            <span class="absolute top-3 left-3 bg-ivory/95 px-3 py-1 text-[10px] uppercase tracking-widest font-semibold text-charcoal border border-borderSand">
+              MOQ: 100 Pcs
+            </span>
+          </div>
+          <div class="p-6">
+            <span class="text-[11px] uppercase tracking-widest text-bronze font-semibold">Menswear</span>
+            <h3 class="text-2xl font-semibold text-charcoal mt-1">Pure Linen &amp; Giza Cotton Shirts</h3>
+            <p class="text-sm text-slate mt-2 leading-relaxed">
+              Single-needle tailored formal and resort shirts crafted from 100% European flax linen and long-staple cotton.
+            </p>
+          </div>
+        </div>
+        <div class="px-6 pb-6 pt-3 border-t border-borderSand/60 flex items-center justify-between">
+          <span class="text-xs text-slate">GSM: 130–160 • S to 3XL</span>
+          <button onclick="inquireProduct('Pure Linen & Giza Cotton Shirts')" class="text-xs uppercase tracking-wider font-semibold text-charcoal hover:text-bronze flex items-center gap-1">
+            <span>Inquire</span>
+            <span>&rarr;</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="product-card group bg-white border border-borderSand flex flex-col justify-between" data-category="womenswear">
+        <div>
+          <div class="aspect-[4/5] overflow-hidden bg-linen relative">
+            <img
+              src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80"
+              alt="Contemporary Womenswear Co-ord Sets & Dresses"
+              class="product-img w-full h-full object-cover transition-transform duration-500"
+            />
+            <span class="absolute top-3 left-3 bg-ivory/95 px-3 py-1 text-[10px] uppercase tracking-widest font-semibold text-charcoal border border-borderSand">
+              MOQ: 60 Pcs
+            </span>
+          </div>
+          <div class="p-6">
+            <span class="text-[11px] uppercase tracking-widest text-bronze font-semibold">Womenswear</span>
+            <h3 class="text-2xl font-semibold text-charcoal mt-1">Structured Co-ords &amp; Resort Dresses</h3>
+            <p class="text-sm text-slate mt-2 leading-relaxed">
+              Fluid viscose-crepe and organic cotton-poplin silhouettes engineered for boutique retail and resort collections.
+            </p>
+          </div>
+        </div>
+        <div class="px-6 pb-6 pt-3 border-t border-borderSand/60 flex items-center justify-between">
+          <span class="text-xs text-slate">GSM: 120–180 • XS to XXL</span>
+          <button onclick="inquireProduct('Structured Co-ords & Resort Dresses')" class="text-xs uppercase tracking-wider font-semibold text-charcoal hover:text-bronze flex items-center gap-1">
+            <span>Inquire</span>
+            <span>&rarr;</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="product-card group bg-white border border-borderSand flex flex-col justify-between" data-category="essentials">
+        <div>
+          <div class="aspect-[4/5] overflow-hidden bg-linen relative">
+            <img
+              src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+              alt="Heavyweight Combed Cotton Knitwear & Tees"
+              class="product-img w-full h-full object-cover transition-transform duration-500"
+            />
+            <span class="absolute top-3 left-3 bg-ivory/95 px-3 py-1 text-[10px] uppercase tracking-widest font-semibold text-charcoal border border-borderSand">
+              MOQ: 150 Pcs
+            </span>
+          </div>
+          <div class="p-6">
+            <span class="text-[11px] uppercase tracking-widest text-bronze font-semibold">Essentials &amp; Knits</span>
+            <h3 class="text-2xl font-semibold text-charcoal mt-1">Heavyweight Supima &amp; French Terry</h3>
+            <p class="text-sm text-slate mt-2 leading-relaxed">
+              Bio-washed, pre-shrunk knitwear blanks and private-label streetwear essentials with custom screen or puff print.
+            </p>
+          </div>
+        </div>
+        <div class="px-6 pb-6 pt-3 border-t border-borderSand/60 flex items-center justify-between">
+          <span class="text-xs text-slate">GSM: 220–380 • Pantone Dyed</span>
+          <button onclick="inquireProduct('Heavyweight Supima & French Terry')" class="text-xs uppercase tracking-wider font-semibold text-charcoal hover:text-bronze flex items-center gap-1">
+            <span>Inquire</span>
+            <span>&rarr;</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="product-card group bg-white border border-borderSand flex flex-col justify-between" data-category="menswear">
+        <div>
+          <div class="aspect-[4/5] overflow-hidden bg-linen relative">
+            <img
+              src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=80"
+              alt="Tailored Trousers & Chinos"
+              class="product-img w-full h-full object-cover transition-transform duration-500"
+            />
+            <span class="absolute top-3 left-3 bg-ivory/95 px-3 py-1 text-[10px] uppercase tracking-widest font-semibold text-charcoal border border-borderSand">
+              MOQ: 100 Pcs
+            </span>
+          </div>
+          <div class="p-6">
+            <span class="text-[11px] uppercase tracking-widest text-bronze font-semibold">Menswear</span>
+            <h3 class="text-2xl font-semibold text-charcoal mt-1">Stretch Twill Chinos &amp; Pleated Trousers</h3>
+            <p class="text-sm text-slate mt-2 leading-relaxed">
+              Garment-dyed cotton-elastane twill trousers with reinforced waistbands, horn buttons, and tapered or relaxed fits.
+            </p>
+          </div>
+        </div>
+        <div class="px-6 pb-6 pt-3 border-t border-borderSand/60 flex items-center justify-between">
+          <span class="text-xs text-slate">GSM: 240–290 • Waist 28–42</span>
+          <button onclick="inquireProduct('Stretch Twill Chinos & Pleated Trousers')" class="text-xs uppercase tracking-wider font-semibold text-charcoal hover:text-bronze flex items-center gap-1">
+            <span>Inquire</span>
+            <span>&rarr;</span>
+          </button>
+        </div>
+      </article>
+
+      <!-- Card 6 -->
+      <article class="product-card group bg-white border border-borderSand flex flex-col justify-between" data-category="ethnic">
+        <div>
+          <div class="aspect-[4/5] overflow-hidden bg-linen relative">
+            <img
+              src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=900&q=80"
+              alt="Unstitched Suit Sets & Woven Dupattas"
+              class="product-img w-full h-full object-cover transition-transform duration-500"
+            />
+            <span class="absolute top-3 left-3 bg-ivory/95 px-3 py-1 text-[10px] uppercase tracking-widest font-semibold text-charcoal border border-borderSand">
+              MOQ: 40 Sets
+            </span>
+          </div>
+          <div class="p-6">
+            <span class="text-[11px] uppercase tracking-widest text-bronze font-semibold">Ethnic &amp; Festive</span>
+            <h3 class="text-2xl font-semibold text-charcoal mt-1">Banarasi Jacquard &amp; Unstitched Sets</h3>
+            <p class="text-sm text-slate mt-2 leading-relaxed">
+              Curated wholesale lots of jacquard weaves, digital-printed modal silks, and artisanal dupattas for multi-brand outlets.
+            </p>
+          </div>
+        </div>
+        <div class="px-6 pb-6 pt-3 border-t border-borderSand/60 flex items-center justify-between">
+          <span class="text-xs text-slate">3-Piece Sets • Ready Stock</span>
+          <button onclick="inquireProduct('Banarasi Jacquard & Unstitched Sets')" class="text-xs uppercase tracking-wider font-semibold text-charcoal hover:text-bronze flex items-center gap-1">
+            <span>Inquire</span>
+            <span>&rarr;</span>
+          </button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- B2B Trade Capabilities Section -->
+  <section id="trade-capabilities" class="py-20 bg-charcoal text-ivory">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-14">
+        <span class="text-xs uppercase tracking-[0.25em] text-bronze font-semibold block mb-2">Built for Retail &amp; Export Partners</span>
+        <h2 class="text-4xl sm:text-5xl font-semibold text-ivory">End-to-End Garment Trading Infrastructure</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="p-8 border border-white/15 bg-white/[0.02]">
+          <span class="font-editorial text-3xl text-bronze">01</span>
+          <h3 class="text-2xl font-semibold mt-4 mb-3">Ready-to-Ship Wholesale</h3>
+          <p class="text-sm text-ivory/75 leading-relaxed">
+            Immediate dispatch from our seasonal core inventory with low minimum order quantities, enabling boutique retailers to restock fast-moving styles without over-leveraging inventory.
+          </p>
+        </div>
+
+        <div class="p-8 border border-white/15 bg-white/[0.02]">
+          <span class="font-editorial text-3xl text-bronze">02</span>
+          <h3 class="text-2xl font-semibold mt-4 mb-3">Private Label &amp; OEM Manufacturing</h3>
+          <p class="text-sm text-ivory/75 leading-relaxed">
+            Full tech-pack execution including custom fabric dyeing, Pantone matching, embroidered or woven neck labels, custom hangtags, and sustainable retail packaging.
+          </p>
+        </div>
+
+        <div class="p-8 border border-white/15 bg-white/[0.02]">
+          <span class="font-editorial text-3xl text-bronze">03</span>
+          <h3 class="text-2xl font-semibold mt-4 mb-3">4-Point Fabric &amp; Stitch Audit</h3>
+          <p class="text-sm text-ivory/75 leading-relaxed">
+            Every lot undergoes colorfastness testing, shrinkage verification, and needle-detection checks prior to container or air-freight dispatch across India and overseas ports.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craftsmanship & Heritage Section -->
+  <section id="craftsmanship" class="py-20 md:py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 order-2 lg:order-1">
+        <div class="grid grid-cols-2 gap-4">
+          <img
+            src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=700&q=80"
+            alt="Fabric swatches and textile texture"
+            class="aspect-[3/4] object-cover border border-borderSand"
+          />
+          <img
+            src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=700&q=80"
+            alt="Precision garment tailoring workshop"
+            class="aspect-[3/4] object-cover border border-borderSand mt-8"
+          />
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 order-1 lg:order-2 space-y-6">
+        <span class="text-xs uppercase tracking-[0.25em] text-bronze font-semibold block">The Dwarkaa Standard</span>
+        <h2 class="text-4xl sm:text-5xl font-semibold text-charcoal leading-tight">
+          Rooted in Textile Integrity, Scaled for Modern Supply Chains.
+        </h2>
+        <p class="text-base text-slate leading-relaxed">
+          At Dwarkaa High Trading, we believe great garments begin long before the cutting table. By partnering directly with certified spinning mills, artisanal weavers, and compliant stitching units across India's premier textile clusters, we eliminate middleman markups while guaranteeing consistent fabric hand-feel.
+        </p>
+        <ul class="space-y-3 text-sm text-charcoal pt-2">
+          <li class="flex items-start gap-3">
+            <span class="text-bronze font-bold">&#10003;</span>
+            <span><strong>AZO-Free &amp; OEKO-TEX® Aligned Dyes:</strong> Skin-safe, wash-durable color vibrancy across every batch.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-bronze font-bold">&#10003;</span>
+            <span><strong>7–14 Day Rapid Sampling:</strong> Physical proto-samples shipped to your design studio before bulk commitment.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="text-bronze font-bold">&#10003;</span>
+            <span><strong>Transparent Trade Terms:</strong> Clear FOB, CIF, and EXW pricing with dedicated account managers.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sample & Wholesale Inquiry Form -->
+  <section id="inquiry" class="py-20 bg-linen border-t border-borderSand px-4 sm:px-6 lg:px-8">
+    <div class="max-w-5xl mx-auto bg-ivory border border-borderSand p-8 sm:p-12 md:p-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+        <!-- Left Info -->
+        <div class="lg:col-span-5 space-y-6">
+          <span class="text-xs uppercase tracking-[0.25em] text-bronze font-semibold block">Trade Desk</span>
+          <h2 class="text-3xl sm:text-4xl font-semibold text-charcoal">Request Line Sheets or Sample Swatches</h2>
+          <p class="text-sm text-slate leading-relaxed">
+            Share your sourcing requirements, estimated order volume, or custom label inquiry. Our merchandising desk responds within 24 business hours.
+          </p>
+
+          <div class="pt-4 border-t border-borderSand space-y-4 text-sm">
+            <div>
+              <span class="text-xs uppercase tracking-wider text-slate block">Trade &amp; Sourcing Office</span>
+              <span class="font-medium text-charcoal">Dwarkaa High Trading, Apparel &amp; Textile Hub, India</span>
+            </div>
+            <div>
+              <span class="text-xs uppercase tracking-wider text-slate block">Merchandising Desk</span>
+              <span class="font-medium text-charcoal">trade@dwarkaahightrading.com</span>
+            </div>
+            <div>
+              <span class="text-xs uppercase tracking-wider text-slate block">Business Hours</span>
+              <span class="font-medium text-charcoal">Mon – Sat: 10:00 AM – 7:00 PM IST</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Form -->
+        <div class="lg:col-span-7">
+          <form id="trade-form" class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs uppercase tracking-wider font-semibold text-charcoal mb-1.5">Full Name *</label>
+                <input type="text" required placeholder="Aarav Mehta" class="w-full px-4 py-3 bg-white border border-borderSand text-sm focus:outline-none focus:border-charcoal" />
+              </div>
+              <div>
+                <label class="block text-xs uppercase tracking-wider font-semibold text-charcoal mb-1.5">Company / Store Name *</label>
+                <input type="text" required placeholder="Vastra Retail Pvt. Ltd." class="w-full px-4 py-3 bg-white border border-borderSand text-sm focus:outline-none focus:border-charcoal" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs uppercase tracking-wider font-semibold text-charcoal mb-1.5">Work Email *</label>
+                <input type="email" required placeholder="buying@company.com" class="w-full px-4 py-3 bg-white border border-borderSand text-sm focus:outline-none focus:border-charcoal" />
+              </div>
+              <div>
+                <label class="block text-xs uppercase tracking-wider font-semibold text-charcoal mb-1.5">Phone / WhatsApp *</label>
+                <input type="tel" required placeholder="+91 98XXX XXXXX" class="w-full px-4 py-3 bg-white border border-borderSand text-sm focus:outline-none focus:border-charcoal" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs uppercase tracking-wider font-semibold text-charcoal mb-1.5">Category of Interest</label>
+                <select id="inquiry-category" class="w-full px-4 py-3 bg-white border border-borderSand text-sm focus:outline-none focus:border-charcoal">
+                  <option value="General Wholesale Line Sheet">General Wholesale Line Sheet</option>
+                  <option value="Ethnic & Festive Wear">Ethnic &amp; Festive Wear</option>
+                  <option value="Menswear (Shirts & Trousers)">Menswear (Shirts &amp; Trousers)</option>
+                  <option value="Womenswear & Co-ords">Womenswear &amp; Co-ords</option>
+                  <option value="Essentials & Knitwear">Essentials &amp; Knitwear</option>
+                  <option value="Private Label / Custom OEM">Private Label / Custom OEM</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs uppercase tracking-wider font-semibold text-charcoal mb-1.5">Estimated Order Volume</label>
+                <select class="w-full px-4 py-3 bg-white border border-borderSand text-sm focus:outline-none focus:border-charcoal">
+                  <option value="Sample Swatch Kit">Sample Swatch Kit Only</option>
+                  <option value="50 - 250 Units">50 – 250 Units</option>
+                  <option value="250 - 1,000 Units">250 – 1,000 Units</option>
+                  <option value="1,000+ Units">1,000+ Units (Bulk Container/Air)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs uppercase tracking-wider font-semibold text-charcoal mb-1.5">Sourcing Notes / Fabric Specs</label>
+              <textarea id="inquiry-notes" rows="3" placeholder="Mention target price points, preferred fabrics (e.g., 100% linen, Chanderi, 240 GSM cotton), or delivery timeline..." class="w-full px-4 py-3 bg-white border border-borderSand text-sm focus:outline-none focus:border-charcoal"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-4 bg-charcoal text-ivory text-xs uppercase tracking-[0.2em] font-semibold hover:bg-bronze transition-colors">
+              Submit Trade Inquiry
+            </button>
+          </form>
+
+          <!-- Confirmation Message -->
+          <div id="form-success" class="hidden p-8 bg-white border border-bronze/40 text-center space-y-3">
+            <div class="w-12 h-12 mx-auto bg-bronze/10 text-bronze rounded-full flex items-center justify-center text-xl font-bold">
+              &#10003;
+            </div>
+            <h3 class="text-2xl font-semibold text-charcoal">Trade Inquiry Received</h3>
+            <p class="text-sm text-slate">
+              Thank you for contacting <strong>Dwarkaa High Trading</strong>. Our senior merchandiser will share the requested line sheet and wholesale pricing within 24 hours.
+            </p>
+            <button onclick="resetForm()" class="mt-2 px-5 py-2 border border-charcoal text-xs uppercase tracking-wider font-semibold hover:bg-linen">
+              Send Another Inquiry
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimalist Footer -->
+  <footer class="bg-charcoal text-ivory/80 border-t border-white/10 py-14 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+      <div>
+        <span class="font-editorial text-2xl font-bold tracking-wider text-ivory block">DWARKAA HIGH TRADING</span>
+        <p class="text-xs text-ivory/60 mt-1">Wholesale Garments • Textile Sourcing • Private Label Apparel</p>
+      </div>
+      <div class="flex flex-wrap gap-6 text-xs uppercase tracking-wider">
+        <a href="#collections" class="hover:text-bronze transition-colors">Collections</a>
+        <a href="#trade-capabilities" class="hover:text-bronze transition-colors">Bulk &amp; OEM</a>
+        <a href="#craftsmanship" class="hover:text-bronze transition-colors">Quality Audit</a>
+        <a href="#inquiry" class="hover:text-bronze transition-colors">Contact Desk</a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row justify-between text-xs text-ivory/50 gap-4">
+      <p>&copy; 2026 Dwarkaa High Trading. All rights reserved.</p>
+      <p>Domestic Wholesale &amp; Global Apparel Export</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Digital Lookbook Modal -->
+  <div id="lookbook-modal" class="fixed inset-0 z-50 hidden modal-backdrop flex items-center justify-center p-4">
+    <div class="bg-ivory border border-borderSand max-w-2xl w-full p-6 sm:p-10 relative shadow-2xl">
+      <button onclick="closeLookbook()" class="absolute top-5 right-5 text-charcoal hover:text-bronze text-2xl leading-none" aria-label="Close modal">&times;</button>
+      <span class="text-[11px] uppercase tracking-[0.25em] text-bronze font-semibold block">2026 Seasonal Trade Edition</span>
+      <h3 class="text-3xl sm:text-4xl font-semibold text-charcoal mt-1">Dwarkaa Wholesale Line Sheet</h3>
+      <p class="text-sm text-slate mt-2">
+        Preview our flagship fabric categories, GSM specifications, and tiered wholesale pricing matrix.
+      </p>
+
+      <div class="mt-6 border border-borderSand bg-white divide-y divide-borderSand text-sm">
+        <div class="p-4 flex justify-between items-center">
+          <div>
+            <span class="font-semibold text-charcoal block">01. Festive &amp; Ethnic Weaves</span>
+            <span class="text-xs text-slate">Chanderi Silk, Banarasi Jacquard, Embroidered Kurtas</span>
+          </div>
+          <span class="text-xs font-semibold text-bronze">MOQ 40–50 Sets</span>
+        </div>
+        <div class="p-4 flex justify-between items-center">
+          <div>
+            <span class="font-semibold text-charcoal block">02. Menswear Tailored &amp; Resort</span>
+            <span class="text-xs text-slate">100% Flax Linen Shirts, Giza Cotton, Stretch Chinos</span>
+          </div>
+          <span class="text-xs font-semibold text-bronze">MOQ 100 Pcs</span>
+        </div>
+        <div class="p-4 flex justify-between items-center">
+          <div>
+            <span class="font-semibold text-charcoal block">03. Womenswear Contemporary</span>
+            <span class="text-xs text-slate">Viscose Crepe Co-ords, Poplin Resort Dresses</span>
+          </div>
+          <span class="text-xs font-semibold text-bronze">MOQ 60 Pcs</span>
+        </div>
+        <div class="p-4 flex justify-between items-center">
+          <div>
+            <span class="font-semibold text-charcoal block">04. Heavyweight Knitwear &amp; Blanks</span>
+            <span class="text-xs text-slate">240–380 GSM Supima Cotton &amp; French Terry</span>
+          </div>
+          <span class="text-xs font-semibold text-bronze">MOQ 150 Pcs</span>
+        </div>
+      </div>
+
+      <div class="mt-6 flex flex-col sm:flex-row gap-3 justify-end">
+        <button onclick="closeLookbook()" class="px-5 py-2.5 border border-borderSand text-xs uppercase tracking-wider font-semibold text-charcoal hover:bg-linen">
+          Close Preview
+        </button>
+        <a href="#inquiry" onclick="closeLookbook()" class="px-6 py-2.5 bg-charcoal text-ivory text-xs uppercase tracking-wider font-semibold text-center hover:bg-bronze transition-colors">
+          Request Full PDF &amp; Price List
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vanilla JavaScript for Filtering, Modal & Inquiry Prefill -->
+  <script>
+    // Mobile Menu Toggle
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Collection Category Filtering
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const productCards = document.querySelectorAll('.product-card');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => {
+          b.classList.remove('bg-charcoal', 'text-ivory', 'border-charcoal');
+          b.classList.add('bg-transparent', 'text-charcoal', 'border-borderSand');
+        });
+        btn.classList.remove('bg-transparent', 'text-charcoal', 'border-borderSand');
+        btn.classList.add('bg-charcoal', 'text-ivory', 'border-charcoal');
+
+        const filter = btn.getAttribute('data-filter');
+        productCards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Prefill Inquiry Form when clicking "Inquire ->" on a product card
+    function inquireProduct(productName) {
+      const notesField = document.getElementById('inquiry-notes');
+      notesField.value = `Interested in wholesale line sheet, MOQ tiers, and sample availability for: ${productName}.`;
+      document.getElementById('inquiry').scrollIntoView({ behavior: 'smooth' });
+      notesField.focus();
+    }
+
+    // Lookbook Modal Controls
+    const modal = document.getElementById('lookbook-modal');
+    function openLookbook() {
+      modal.classList.remove('hidden');
+      mobileMenu.classList.add('hidden');
+    }
+    function closeLookbook() {
+      modal.classList.add('hidden');
+    }
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeLookbook();
+    });
+
+    // Trade Form Submission Handler
+    const tradeForm = document.getElementById('trade-form');
+    const formSuccess = document.getElementById('form-success');
+
+    tradeForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      tradeForm.classList.add('hidden');
+      formSuccess.classList.remove('hidden');
+    });
+
+    function resetForm() {
+      tradeForm.reset();
+      formSuccess.classList.add('hidden');
+      tradeForm.classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
